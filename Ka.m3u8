@@ -1,0 +1,205 @@
+{
+  "app_version_code": 2,
+  "app_apk_url": "https://www.dropbox.com/scl/fi/mzc710286w50wapnvw7y6/GOSports_TV.apk?rlkey=01w0ka6lcpfwuhvssd5wkr7cg&st=to2nc36z&dl=1",
+  "app_changelog": "Añadida compatibilidad con Android TV y bloqueo de protector de pantalla.",
+  "groups": [
+    {
+      "id": "espn_group",
+      "name": "📺 SECCIÓN ESPN",
+      "channels": [
+        {
+          "id": "espn_arg",
+          "name": "ESPN Argentina",
+          "url": "https://tvf90.com/canal.php?stream=espn",
+          "logoUrl": "https://brandemia.org/sites/default/files/inline/images/espn_logo_antes_despues.jpg",
+          "enabled": true
+        },
+        {
+          "id": "e1_col",
+          "name": "ESPN Colombia",
+          "url": "http://45.236.151.86:3232/play/a1g4/index.m3u8",
+          "logoUrl": "https://brandemia.org/sites/default/files/inline/images/espn_logo_antes_despues.jpg",
+          "enabled": true
+        },
+        {
+          "id": "e1_cl",
+          "name": "ESPN Chile",
+          "url": "https://tvf90.com/online.php?stream=espn",
+          "logoUrl": "https://brandemia.org/sites/default/files/inline/images/espn_logo_antes_despues.jpg",
+          "enabled": true
+        },
+        {
+          "id": "espn2_arg",
+          "name": "ESPN 2 Argentina",
+          "url": "http://45.188.229.33:8000/play/a1ay/index.m3u8",
+          "logoUrl": "https://brandemia.org/sites/default/files/inline/images/espn_logo_antes_despues.jpg",
+          "enabled": true
+        },
+        {
+          "id": "espn2_col",
+          "name": "ESPN 2 Colombia",
+          "url": "http://45.236.151.86:3232/play/a0vu/index.m3u8",
+          "logoUrl": "https://brandemia.org/sites/default/files/inline/images/espn_logo_antes_despues.jpg",
+          "enabled": true
+        },
+        {
+          "id": "e3",
+          "name": "ESPN 3",
+          "url": "http://181.78.8.199:8000/play/a0b3/index.m3u8",
+          "logoUrl": "https://brandemia.org/sites/default/files/inline/images/espn_logo_antes_despues.jpg",
+          "enabled": true
+        },
+        {
+          "id": "e4",
+          "name": "ESPN 4",
+          "url": "https://tvf90.com/1.php?stream=espn4",
+          "enabled": true
+        },
+        {
+          "id": "e5",
+          "name": "ESPN 5",
+          "url": "http://181.78.8.199:8000/play/a0do/index.m3u8",
+          "enabled": true
+        },
+        {
+          "id": "e7",
+          "name": "ESPN 7",
+          "url": "http://190.108.83.69:8000/play/a049/index.m3u8",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "dsports_group",
+      "name": "📺 SECCIÓN DSPORTS",
+      "channels": [
+        {
+          "id": "ds1_arg",
+          "name": "DSports Argentina",
+          "url": "https://tvf90.com/1.php?stream=dsports",
+          "enabled": true
+        },
+        {
+          "id": "ds2",
+          "name": "DSports 2",
+          "url": "https://streamtp.site/channel/dsports2.html",
+          "enabled": true
+        },
+        {
+          "id": "ds_chile",
+          "name": "DSports Chile",
+          "url": "http://179.1.158.52:8000/play/a05w/index.m3u8",
+          "enabled": true
+        },
+        {
+          "id": "dsplus",
+          "name": "DSports +",
+          "url": "https://streamtp.site/channel/dsportsplus.html",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "fox_sports_group",
+      "name": "📺 SECCIÓN FOX SPORTS",
+      "channels": [
+        {
+          "id": "fs1_arg",
+          "name": "Fox Sports 1 Argentina",
+          "url": "https://deportelibre.top/en-vivo-online/fox-sports/embed3.php",
+          "enabled": true
+        },
+        {
+          "id": "fs2_arg",
+          "name": "Fox Sports 2 Argentina",
+          "url": "https://streamxhd.sbs/live1.php?stream=fox2ar",
+          "enabled": true
+        },
+        {
+          "id": "fs3_arg",
+          "name": "Fox Sports 3 Argentina",
+          "url": "https://zonatv.online/canales.php?id=foxsports3-op3",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "otros_group",
+      "name": "📺 OTROS CANALES",
+      "channels": [
+        {
+          "id": "win_sports",
+          "name": "Win Sports",
+          "url": "http://181.225.190.242:8000/play/a03r",
+          "enabled": true
+        },
+        {
+          "id": "tyc_arg",
+          "name": "TyC Sports Argentina",
+          "url": "http://45.186.254.75:8000/play/a08n/index.m3u8",
+          "enabled": true
+        },
+        {
+          "id": "teleamazonas",
+          "name": "Teleamazonas",
+          "url": "http://205.235.6.29:8000/play/a0yd/index.m3u8?hls",
+          "enabled": true
+        },
+        {
+          "id": "ecuavisa",
+          "name": "Ecuavisa",
+          "url": "https://jireh-5-hls-video-us-isp.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/ecuavisa/livestream0/chunks.m3u8?dpssid=b25913240136a653316d36ab&sid=ba5t1l1xb212959123016a653316d36a9&ndvc=1",
+          "enabled": true
+        },
+        {
+          "id": "dazn_f1",
+          "name": "DAZN F1",
+          "url": "http://m3u.tvcluboficial.com/free/Asdfanmc/zRZ/426.m3u8",
+          "enabled": true
+        },
+        {
+          "id": "Universo HD",
+          "name": "UNIVERSO",
+          "url": "https://tvf90.com/hd.php?stream=universo",
+          "enabled": true
+        },
+        {
+          "id": "Sky Sports HD",
+          "name": "Sky Sports",
+          "url": "http://45.228.234.9:8000/play/a06b/index.m3u8",
+          "enabled": true
+        },
+        {
+          "id": "Telemundo USA",
+          "name": "Telemundo Miami",
+          "url": "https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8",
+          "enabled": true
+        },
+        {
+          "id": "Telefe Argentina",
+          "name": "Telefe",
+          "url": "http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8",
+          "enabled": true
+        },
+        {
+          "id": "GoSports Channel",
+          "name": "GoSports",
+          "url": "https://fluger.tv/page/GoSports/gosports",
+          "enabled": true
+        },
+        {
+          "id": "Tnt Sports Premium Argentina",
+          "name": "TNT Sports Premium",
+          "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8",
+          "enabled": true
+        }, 
+        {
+          "id": "TeleDeporte España",
+          "name": "TeleDeporte Esp",
+          "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15601&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]",
+          "enabled": true
+        },
+      ]
+    }
+  ]
+}
